@@ -40,11 +40,14 @@ class Frontend
         });
 
         App::behavior()->addBehavior('urlHandlerGetArgsDocument', function (Url $handler): void {
-            $found = $redir = false;
+            $found = false;
+            $redir = false;
             $type  = '';
-            $part  = $args = $_SERVER['URL_REQUEST_PART'];
+            $part = $_SERVER['URL_REQUEST_PART'];
+            $args = $_SERVER['URL_REQUEST_PART'];
             if (!is_string($part) || !is_string($args)) {
-                $part = $args = '';
+                $part = '';
+                $args = '';
             }
 
             // load all Aliases
