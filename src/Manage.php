@@ -63,7 +63,7 @@ class Manage
                 asort($order);
                 $order = array_keys($order);
             } elseif (!empty($_POST['alias_order']) && is_string($_POST['alias_order'])) {
-                $order = explode(',', $_POST['alias_order']);
+                $order = array_map(intval(...), explode(',', $_POST['alias_order']));
             }
 
             try {
@@ -73,7 +73,7 @@ class Manage
                         $stack[] = new AliasRow(
                             is_string($alias['alias_url']) ? $alias['alias_url'] : '',
                             is_string($alias['alias_destination']) ? $alias['alias_destination'] : '',
-                            (int) (array_search($k, $order) ?: 0),
+                            array_search($k, $order, true) ?: 0,
                             !empty($alias['alias_redirect']),
                         );
                     }
