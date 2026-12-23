@@ -76,7 +76,7 @@ Avec ce seul alias, `http://monblog/mot/recettes` affiche la page du mot-clé «
 ## Redirection visible ou non
 
 * **Case décochée** : l'adresse de l'alias reste dans la barre d'adresse du navigateur, et le contenu de la destination s'affiche.
-* **Case cochée** : le visiteur est redirigé vers la destination, dont l'adresse s'affiche. C'est préférable quand l'alias remplace une ancienne adresse : les moteurs de recherche et les favoris adoptent la nouvelle.
+* **Case cochée** : le visiteur est redirigé vers la destination, dont l'adresse s'affiche. C'est préférable quand l'alias remplace une ancienne adresse : la redirection est permanente (code HTTP 301), les moteurs de recherche et les favoris adoptent la nouvelle. Les navigateurs la gardent en mémoire : si vous corrigez ensuite l'alias, un visiteur déjà passé peut continuer d'aller vers l'ancienne destination tant que son cache n'est pas vidé.
 
 ## Modifier, ordonner et supprimer
 

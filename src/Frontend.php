@@ -73,6 +73,8 @@ class Frontend
 
             // Use visible redirection
             if ($redir) {
+                // The alias replaces an old address: permanent redirection
+                http_response_code(301);
                 Http::redirect(App::blog()->url() . $part);
             }
 
