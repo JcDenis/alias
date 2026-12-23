@@ -59,7 +59,9 @@ class Manage
             $order = [];
             if (empty($_POST['alias_order']) && !empty($_POST['order']) && is_array($_POST['order'])) {
                 $order = $_POST['order'];
-                $order = array_flip(array_filter($order, fn ($k, $v): bool => is_string($k) && is_string($v), ARRAY_FILTER_USE_BOTH));
+                $order = array_filter($order, is_numeric(...));
+                asort($order);
+                $order = array_keys($order);
             } elseif (!empty($_POST['alias_order']) && is_string($_POST['alias_order'])) {
                 $order = explode(',', $_POST['alias_order']);
             }
