@@ -22,7 +22,7 @@ $this->registerModule(
     'alias',
     "Create aliases of your blog's URLs",
     'Olivier Meunier and contributors',
-    '2.5',
+    '2.6',
     [
         'requires'    => [['core', '2.39']],
         'permissions' => 'My',
@@ -31,6 +31,6 @@ $this->registerModule(
         'support'     => 'https://github.com/JcDenis/' . $this->id . '/issues',
         'details'     => 'https://github.com/JcDenis/' . $this->id . '/',
         'repository'  => 'https://raw.githubusercontent.com/JcDenis/' . $this->id . '/master/dcstore.xml',
-        'date'        => '2026-12-23T05:57:16+00:00',
+        'date'        => '2026-12-23T07:03:31+00:00',
     ]
 );

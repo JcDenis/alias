@@ -1,3 +1,8 @@
+alias 2.6 - 2026.12.23
+===========================================================
+* [fix] Positions typed by hand were ignored when drag and drop is disabled
+* [refactor] Apply Rector suggestions
+
 alias 2.5 - 2026.12.23
 ===========================================================
 * [change] Visible redirections are now permanent (HTTP 301) (#4)
