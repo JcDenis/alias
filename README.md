@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/jcdenis/alias?color=lightblue)](https://github.com/JcDenis/alias/releases)
 ![Date](https://img.shields.io/github/release-date/jcdenis/alias?color=red)
-[![Dotclear](https://img.shields.io/badge/dotclear-v2.36-137bbb.svg)](https://fr.dotclear.org/download)
+[![Dotclear](https://img.shields.io/badge/dotclear-v2.39-137bbb.svg)](https://fr.dotclear.org/download)
 [![Repository](https://img.shields.io/badge/repository-official-9ac123.svg)](https://dotclear.org/plugin/detail/alias)
 [![License](https://img.shields.io/github/license/jcdenis/alias?color=white)](https://github.com/JcDenis/alias/blob/master/LICENSE)
 
@@ -17,7 +17,7 @@ A [user guide in French](https://github.com/JcDenis/alias/blob/master/docs/fr/ut
 ## REQUIREMENTS
 
 * Dotclear 2.39
-* PHP 8.1+
+* PHP 8.2+
 * Dotclear admin permission for management
 
 ## USAGE
