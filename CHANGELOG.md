@@ -1,3 +1,8 @@
+alias 2.5 - 2026.12.23
+===========================================================
+* [change] Visible redirections are now permanent (HTTP 301) (#4)
+* [refactor] Apply Rector suggestions
+
 alias 2.4.1 - 2026.11.23
 ===========================================================
 * [new] Aliases for an AI assistant connected with ClaudetteMcp (list_aliases, add_alias)
